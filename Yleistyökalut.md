@@ -1,5 +1,4 @@
 # Toimistosovellukset
-
 * Microsoft Office täydellisenä paikallisena asennuksena
 * PDFGear
 
@@ -16,9 +15,18 @@
 # Tekoäly
 * Orange Data Mining
 
+# Paikkatiedot
+* QGIS
+* GRASS
+
 # Digitaalinen media
 * Fusion 360
 * Davinci Resolve 18
 
 # Apuohjelmat
 * 7-zip
+
+# Virtualisointityökalut
+
+* VMWare Workstation
+* Windows Subsystem for Linux (WSL)

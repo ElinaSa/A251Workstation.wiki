@@ -1,6 +1,7 @@
 # Toimistosovellukset
 * Microsoft Office täydellisenä paikallisena asennuksena
 * PDFGear
+* Microsoft Teams for School and Work
 
 # Tietoliikenne ja tiedonsiirto
 * PuTTY
@@ -22,11 +23,13 @@
 # Digitaalinen media
 * Fusion 360
 * Davinci Resolve 18
+* OBS Studio
+* ATEM Software Control
 
 # Apuohjelmat
 * 7-zip
 
 # Virtualisointityökalut
-
 * VMWare Workstation
 * Windows Subsystem for Linux (WSL)
+* Docker Desktop

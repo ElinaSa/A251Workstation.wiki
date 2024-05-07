@@ -1,7 +1,11 @@
 # Käyttöjärjestelmä
 
-Käyttöjärjestelmänä on 64-bittinen Windows 10 Enterprise 22H2 (`"I:\ms\KJ\EN\SW_DVD9_Win_Pro_10_22H2_64BIT_English_Pro_Ent_EDU_N_MLF_X23-20019.ISO"`).
+Käyttöjärjestelmäksi on otettu kaksi vaihtoehtoa:
+
+Käyttöjärjestelmä A on 64-bittinen Windows 10 Enterprise 22H2 (`"I:\ms\KJ\EN\SW_DVD9_Win_Pro_10_22H2_64BIT_English_Pro_Ent_EDU_N_MLF_X23-20019.ISO"`).
 I-asema on verkkojako `//10.66.0.162/image`.
+
+Käyttöjärjestelmä B on 64-bittinen Windows 11 Enterprise 23H2 (`"I:\ms\KJ\EN\SW_DVD9_Win_Pro_11_23H2_64BIT_English_Pro_Ent_EDU_N_MLF_X23-59562.ISO"`).
 
 # USB-asennusmedian valmistaminen
 
@@ -16,4 +20,4 @@ Lenovo ThinkCentre M270 -koneessa BIOS-asetuksiin päästään seuraavasti:
 * Kun kone käynnistyy paina `F1`-näppäintä.
 
 HP Elite Desk 800 F4 TWR -koneessa BIOS-asetuksia voi muuttaa seuraavalla tavalla:
-* Kun kone käynnistyy paina `F1`-näppäintä.
+* Kun kone käynnistyy paina `F10`-näppäintä.

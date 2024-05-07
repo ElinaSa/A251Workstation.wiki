@@ -10,4 +10,9 @@ Käyttöjärjestelmä asennetaan USB-laitteelta ja se saadaan käynnistäväksi 
 * Rufus, https://rufus.ie/fi/ 
 * Balena Etcher, https://etcher.balena.io/ 
 
+Oppilaitoksen koneissa käynnistäminen USB-laitteelta on estetty BIOS-asetuksissa. Asennuksen mahdollistamiseksi on muutettava käynnistysasetuksia. 
+
+Lenovo ThinkCentre M270 -koneessa BIOS-asetuksiin päästään seuraavasti:
+
+HP Elite Desk 800 F4 TWR -koneessa BIOS-asetuksia voi muuttaa seuraavalla tavalla:
 

@@ -31,6 +31,6 @@
 * 7-zip
 
 # Virtualisointityökalut
-* VMWare Workstation
+* VMWare Workstation --> poistuu käytöstä syksyllä 2024, tilalle Microsoftin Hyper-V 
 * Windows Subsystem for Linux (WSL)
 * Docker Desktop
